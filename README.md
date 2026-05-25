@@ -1,93 +1,88 @@
-# 🎲 Dice Game (Python)
 
-A simple and fun command-line dice game built with Python. This project demonstrates the use of Python fundamentals such as loops, functions, conditionals, random number generation, and user input handling.
+# Rock Paper Scissors Game
 
-## 📌 Features
+A simple command-line implementation of the classic **Rock Paper Scissors** game built with Python.
 
-* Roll virtual dice using Python
-* Random dice number generation
-* Multiplayer or single-player gameplay (if applicable)
-* Score tracking
-* Easy-to-understand code structure
-* Beginner-friendly project
+## Features
 
-## 🛠️ Technologies Used
+- Play against the computer
+- Randomized computer choices
+- User-friendly command-line interaction
+- Input validation
+- Beginner-friendly project structure
 
-* Python 3
-* `random` module
+## Built With
 
-## 📂 Project Structure
+- Python 3
 
-```bash
-dice-game/
-│
-├── main.py          # Main game file
-├── README.md        # Project documentation
-└── assets/          # Optional images or sounds
-```
+## Game Rules
 
-## ▶️ How to Run the Project
+- Rock beats Scissors
+- Scissors beats Paper
+- Paper beats Rock
 
-1. Clone the repository:
+## Getting Started
+
+### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/dice-game.git
+git clone https://github.com/bobsega/rock-paper-scissors-game.git
 ```
 
-2. Navigate into the project folder:
+### Navigate to the Project Directory
 
 ```bash
-cd dice-game
+cd rock-paper-scissors-game
 ```
 
-3. Run the Python file:
+### Run the Game
 
 ```bash
 python main.py
 ```
 
-## 🎮 How to Play
+## Example Gameplay
 
-1. Start the game.
-2. Each player rolls the dice.
-3. The program generates a random number between 1 and 6.
-4. Scores are calculated based on the game rules.
-5. The player with the highest score wins.
+```text
+Choose Rock, Paper, or Scissors: rock
 
-## 🧠 Concepts Practiced
+Computer chose: paper
 
-* Variables and data types
-* Loops (`while`, `for`)
-* Functions
-* Conditional statements
-* Random number generation
-* User input/output
-
-## 📸 Example Output
-
-```bash
-Player 1 rolled: 5
-Player 2 rolled: 3
-
-Player 1 wins!
+Computer wins!
 ```
 
-## 🚀 Future Improvements
+## Project Structure
 
-* Add a graphical user interface (GUI)
-* Add betting or point systems
-* Save high scores
-* Add animations and sound effects
-* Online multiplayer support
+```text
+rock-paper-scissors-game/
+│
+├── main.py
+└── README.md
+```
 
-## 🤝 Contributing
+## Future Improvements
 
-Contributions are welcome. Feel free to fork the project and submit a pull request.
+- Add score tracking
+- Add multiple game rounds
+- Build a graphical user interface (GUI)
+- Add sound effects and animations
 
-## 📄 License
+## Learning Objectives
 
-This project is open-source and available under the MIT License.
+This project helps practice:
 
-## 👨‍💻 Author
+- Python basics
+- Conditional statements
+- Loops
+- Functions
+- User input handling
+- Random number generation
 
-Developed using Python as a beginner-friendly game development project.
+## Author
+
+Created by Edward Carter
+
+## License
+
+This project is open source and available under the MIT License.
+````
